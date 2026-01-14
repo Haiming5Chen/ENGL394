@@ -17,33 +17,17 @@
       <li>Oxygen not included</li>
       <li>League of Legend</li>
    </ul>
-
+  </p>
 
 
 <h2>Interests</h2>
-  <p>I am not that good at making music, but I like to <i>listen</i> to music. This table lists some of my favorite albums:
-    <table>
-      <tr>
-        <th>Album</th>
-        <th>Band</th>
-      </tr>
-      <tr>
-        <td>OK Computer</td>
-        <td>Radiohead</td>
-      </tr>
-      <tr>
-        <td>either/or  </td>
-        <td>Elliott Smith</td>
-      </tr>
-      <tr>
-        <td>Late Developers</td>
-        <td>Belle and Sebastian</td>
-      </tr>
-      <tr>
-        <td>The Sophtware Slump</td>
-        <td>Grandaddy</td>
-      </tr>
-    </table>
-    
+  <p>Things that I am interested in and I want to learn a bit even in college courses:
+    <ul>
+      <li>Astronomy, I took over 3 courses about it in past two years. I really like astronomy, but I dont like physics at all.</li>
+      <li>History, I took 1 course about WWII. I really like chinese history, so I watch a lot of videos about it.</li>
+      <li>Politics, not in a professional way, I just want to know what's going on.</li>
+      <li>Science, I am not interested in taking courses of science but quite interested in learn it by videos, like stories behind a theorem.</li>
+   </ul>
+  </p>
   </body>
 </html>
