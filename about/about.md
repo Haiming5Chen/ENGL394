@@ -26,6 +26,6 @@ I am familiar to programming. The following table summarizes my experience with 
 
 ## Words of Wisdom
 
-One of my favorite quotes is from Albert Einstein:
+One of my favorite quotes is from Elizabeth II:
 
-> "The only thing that you absolutely have to know, is the location of the library."
+> "We are all visitors to this time, this place. We are just passing through. Our purpose here is to observe, to learn, to grow, to love... and then we return home."
